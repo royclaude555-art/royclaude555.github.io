@@ -1,26 +1,315 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#19352b" />
-    <meta name="description" content="돈보다 내 삶의 조건을 확인하는 가평 체류 경험. 3일, 일주일, 한 달 동안 직접 살아보고 다음 삶을 선택합니다." />
-    <meta name="keywords" content="가평에서 살아볼까, 농촌 살아보기, 가평 한달살기, 가평 체류, 주거 선택, 삶의 조건" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="ko_KR" />
-    <meta property="og:title" content="가평에서 살아볼까 | 삶의 조건을 확인하는 72시간" />
-    <meta property="og:description" content="돈을 더 버는 삶이 아니라, 내가 감당하고 싶은 하루를 선택하는 방법." />
-    <meta property="og:image" content="https://royclaude555-art.github.io/royclaude555.github.io/assets/hero.webp" />
-    <meta property="og:url" content="https://royclaude555-art.github.io/royclaude555.github.io/" />
-    <title>가평에서 살아볼까 | 삶의 조건을 확인하는 72시간</title>
-    <link rel="canonical" href="https://royclaude555-art.github.io/royclaude555.github.io/" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CPI5BWqj.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-HoGWK6SS.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스키마빌리지 | 로컬에서 다시 시작하는 나의 커리어</title>
+<meta name="claude:search" content="스키마빌리지 홈페이지. 귀촌 전 평생 해온 일과 능력(스키마)을 가평에서 일로 이어가도록 연결하는 로컬 커리어 레지던시를 소개한다. 경력이 지역의 일로 이어지는 예시 띠, 3일·7일·30일 프로그램 사진 카드, 어두운 오픈데이터 인사이트, FAQ, 지원 전에 자신의 경력과 능력을 적는 스키마 카드 양식이 있는 흰 바탕 랜딩 페이지.">
+<meta name="description" content="스키마빌리지 — 도시에서 쌓아 온 나의 일과 능력(스키마)을, 귀촌 후에도 일로 이어가게 하는 가평의 마을. 3일·7일·30일 레지던시로 내 커리어를 가평에 옮겨 심어 봅니다.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="스키마빌리지 | 로컬에서 다시 시작하는 나의 커리어">
+<meta property="og:description" content="평생 쌓아 온 커리어와 능력을, 가평에서 다음 일로 이어가는 로컬 커리어 레지던시.">
+<meta property="og:image" content="./assets/og.jpg">
+<link rel="artifact-thumbnail" href="assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a0a0a'/%3E%3Cpath d='M8 23V14l8-6 8 6v9' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%2315a05a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="스키마빌리지 처음으로">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0a0a0a"/><path d="M8 23V14l8-6 8 6v9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="16" cy="18" r="3" fill="#15a05a"/></svg>
+      스키마빌리지
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#schema">스키마란</a>
+      <a href="#agenda">스키마 플로우</a>
+      <a href="#stay">레지던시</a>
+      <a href="#data">데이터 인사이트</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn dark" href="#join">지원하기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. 히어로 -->
+<div class="hero">
+  <div class="hero-box">
+    <img src="assets/hero.webp" alt="산 아래 논과 마을이 펼쳐진 가평의 여름 풍경" fetchpriority="high">
+    <div class="hero-copy">
+      <small>Local Career Residency · 가평</small>
+      <h1>스키마빌리지</h1>
+      <p>귀촌해도,<br>나의 커리어는 계속됩니다.</p>
+      <a class="btn light" href="#schema">스키마란?</a>
+    </div>
+    <div class="hero-agenda" aria-label="스키마 플로우 세 단계">
+      <a href="#agenda"><b>Discover</b> 나의 스키마 발견</a>
+      <a href="#agenda"><b>Match</b> 로컬 기회와 매칭</a>
+      <a href="#agenda"><b>Launch</b> 가평에서 일을 시작</a>
+    </div>
+  </div>
+</div>
+
+<!-- 2. 스키마란 -->
+<section class="define" id="schema">
+  <div class="wrap reveal">
+    <p class="word">스키마 <span>schema</span></p>
+    <p class="def">한 사람이 평생 쌓아 온<br><mark>일의 경험과 능력, 그리고 일하는 방식</mark>.</p>
+    <div class="one">
+      <span>스키마빌리지</span>
+      <strong>도시에서 쌓아 온 나의 스키마를, 가평에서 다음 커리어로 이어가는 로컬 커리어 빌리지.</strong>
+    </div>
+    <p class="manifesto">귀촌은 커리어의 끝이 아니라, <b>커리어를 옮겨 심는 일</b>입니다.<br>수십 년 길러 온 뿌리를 그대로 가져와, 가평에서 새 가지를 냅니다.</p>
+    <div class="flow" aria-label="스키마 플로우">
+      <div><b>Discover · 발견</b><p>직함이 아니라 내가 실제로 해온 일과 능력을 스키마로 정리합니다.</p></div>
+      <div><b>Match · 매칭</b><p>그 능력을 찾는 가평의 마을·농가·가게·기관과 연결합니다.</p></div>
+      <div><b>Launch · 런칭</b><p>머무는 동안 첫 프로젝트를 실행하고, 지속 가능한 일로 키웁니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 경력이 일로 이어지는 예 -->
+<section class="ask" aria-label="커리어가 가평의 일로 이어지는 예">
+  <p class="wrap ask-title reveal">커리어 매칭 예시 <small>· 연결 방향을 보여주는 예시입니다</small></p>
+  <div class="marquee"><div class="track" id="q1"></div></div>
+  <div class="marquee rev"><div class="track" id="q2"></div></div>
+</section>
+
+<!-- 4. 스키마 플로우 -->
+<section id="agenda">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Schema Flow</span>
+    <h2>귀촌과 커리어를<br>하나로 연결합니다</h2>
+    <p class="lead">귀촌을 망설이게 하는 가장 큰 이유는 집이 아니라 ‘일’입니다. 스키마빌리지는 그 연결을 세 단계로 설계합니다.</p>
+  </div>
+  <div class="wrap agenda-grid">
+    <article class="agenda reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+      <span class="tag">Discover</span>
+      <h3>나의 스키마를 발견한다</h3>
+      <p>직함 대신 능력으로 다시 봅니다. 숫자를 읽던 일, 사람을 설득하던 일, 무언가를 만들던 일. 그 능력이 당신의 스키마입니다.</p>
+    </article>
+    <article class="agenda reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.6 10.6l6.8-3.2M8.6 13.4l6.8 3.2"/></svg></div>
+      <span class="tag">Match</span>
+      <h3>로컬의 기회와 매칭한다</h3>
+      <p>오픈데이터로 지역의 수요를 읽고, 마을·농가·가게·기관이 실제로 찾는 역할과 내 능력을 매칭합니다.</p>
+    </article>
+    <article class="agenda reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11M12 11c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5z"/></svg></div>
+      <span class="tag">Launch</span>
+      <h3>가평에서 일을 런칭한다</h3>
+      <p>머무는 동안 첫 프로젝트를 직접 실행합니다. 한 번의 체험이 아니라, 지속 가능한 일인지 검증합니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 5. 레지던시 -->
+<section id="stay" style="padding-top:0">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Residency</span>
+    <h2>머무는 시간만큼<br>커리어가 자랍니다</h2>
+    <p class="lead">3일은 발견하고, 7일은 시제품처럼 시험하고, 30일은 실제로 런칭합니다.</p>
+  </div>
+  <div class="wrap stay-grid">
+    <article class="stay reveal">
+      <img src="assets/person-c.webp" alt="마당 평상에서 마을 사람들과 함께 식사하는 모습" loading="lazy">
+      <div>
+        <div class="len">3일</div>
+        <h3>Discovery</h3>
+        <p>나의 스키마를 정리하고, 그 능력을 찾는 가평의 사람을 만납니다.</p>
+        <ul><li>스키마 리포트</li><li>로컬 네트워킹</li><li>생활권 탐색</li></ul>
+      </div>
+    </article>
+    <article class="stay reveal">
+      <span class="best">첫 레지던시 추천</span>
+      <img src="assets/person-a.webp" alt="한옥 앞 텃밭에서 모종을 심는 모습" loading="lazy">
+      <div>
+        <div class="len">7일</div>
+        <h3>Prototype</h3>
+        <p>지역의 실제 의뢰 한 건을 맡아, 내 능력이 가평에서도 통하는지 테스트합니다.</p>
+        <ul><li>파일럿 프로젝트 1건</li><li>로컬 협업 파트너</li><li>라이프 리듬 체크</li></ul>
+      </div>
+    </article>
+    <article class="stay reveal">
+      <img src="assets/person-b.webp" alt="작업실에서 목공 일을 하는 모습" loading="lazy">
+      <div>
+        <div class="len">30일</div>
+        <h3>Launch</h3>
+        <p>반복 가능한 일과 한 달 생활비를 함께 놓고, 지속 가능한 모델인지 검증합니다.</p>
+        <ul><li>정기 프로젝트 운영</li><li>수입·생활비 모델</li><li>장기 거주 설계</li></ul>
+      </div>
+    </article>
+  </div>
+  <div class="wrap conds reveal" aria-label="함께 설계하는 다섯 가지">
+    <span><b>커리어</b>이어갈 역할</span>
+    <span><b>공간</b>일하며 사는 집</span>
+    <span><b>네트워크</b>함께 일할 사람</span>
+    <span><b>리듬</b>내게 맞는 속도</span>
+    <span><b>웰빙</b>의료·생활 인프라</span>
+  </div>
+</section>
+
+<!-- 6. 데이터 인사이트 -->
+<section class="data" id="data">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Open Data Insight</span>
+    <h2>귀촌하는 사람 셋 중 하나는<br>‘커리어’ 때문에 움직입니다</h2>
+    <p class="lead">귀촌 이유 1순위는 직업입니다. 가평에서 어떤 기회가 열리고 있는지, 정부 오픈데이터로 읽어 봅니다.</p>
+  </div>
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="인사이트 주제">
+      <button role="tab" id="t-work" aria-selected="true" aria-controls="dash">로컬 커리어</button>
+      <button role="tab" id="t-stay" aria-selected="false" aria-controls="dash">생활인구</button>
+      <button role="tab" id="t-pop" aria-selected="false" aria-controls="dash">주민 인구</button>
+    </div>
+    <div id="dash" role="tabpanel" aria-live="polite"></div>
+
+    <div class="subhead">
+      <h3>곧 연결될 실시간 데이터</h3>
+      <p>공공 API 연동 후 자동 갱신 · 지금은 원문 링크로 연결</p>
+    </div>
+    <div class="apis" id="apis"></div>
+    <p class="src" id="updated"></p>
+  </div>
+</section>
+
+<!-- 7. 결과 -->
+<section>
+  <div class="wrap center reveal">
+    <span class="eyebrow">Next Chapter</span>
+    <h2>레지던시 이후,<br>세 가지 커리어 루트</h2>
+  </div>
+  <div class="wrap outcomes">
+    <div class="outcome reveal"><h3>로컬 커리어</h3><p>일과 공간이 맞아, 가평을 거점으로 본업을 이어갑니다.</p></div>
+    <div class="outcome reveal"><h3>듀얼 커리어</h3><p>도시의 일을 유지하며 가평의 프로젝트를 하나씩 늘려 갑니다.</p></div>
+    <div class="outcome reveal"><h3>스키마 리디자인</h3><p>맞지 않는 부분을 데이터로 남기고, 다음 시도를 위해 스키마를 다시 설계합니다.</p></div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap center reveal">
+    <span class="eyebrow">FAQ</span>
+    <h2>지원 전에 확인하세요</h2>
+  </div>
+  <div class="wrap faq">
+    <details>
+      <summary>농사를 지어야 하나요?</summary>
+      <p>아니요. 스키마빌리지는 농사를 새로 배우는 곳이 아니라, 당신이 이미 잘하는 일을 가평에서 이어가는 곳입니다. 농사는 원하는 분만 더하면 됩니다.</p>
+    </details>
+    <details>
+      <summary>지원할 때 왜 ‘나의 스키마’를 적나요?</summary>
+      <p>해온 일과 능력을 알아야, 그 능력을 찾는 가평의 사람과 기회를 미리 매칭해 둘 수 있습니다. 적어주신 스키마로 레지던시 동안 만날 파트너와 실행할 프로젝트를 준비합니다.</p>
+    </details>
+    <details>
+      <summary>레지던시 동안 정말 일을 할 수 있나요?</summary>
+      <p>7일 Prototype·30일 Launch 과정은 지역의 실제 의뢰나 협업을 한 건 이상 연결하는 것을 목표로 합니다. 매칭 가능 여부와 조건은 지원 내용을 본 뒤 개별로 안내드립니다.</p>
+    </details>
+    <details>
+      <summary>지원하면 바로 결제되나요?</summary>
+      <p>아니요. 지금은 결제 없는 얼리 지원입니다. 매니저가 일정과 공간, 비용을 확인해 따로 안내드리고, 동의하신 뒤에만 참여가 확정됩니다.</p>
+    </details>
+    <details>
+      <summary>가평군·정부의 귀농귀촌 프로그램과는 무엇이 다른가요?</summary>
+      <p>스키마빌리지는 커리어 연결에 집중하는 민간 프로그램으로, 공공 프로그램의 모집·선정·지원금을 대신하지 않습니다. 가평귀농귀촌종합지원센터나 그린대로의 공고도 함께 보시길 권합니다.</p>
+    </details>
+    <details>
+      <summary>남긴 개인정보는 어떻게 쓰이나요?</summary>
+      <p>이름·연락처·스키마는 상담과 커리어 매칭 안내에만 사용합니다. 보유 기간과 파기 방법은 정식 운영 전에 개인정보처리방침으로 확정해 공개합니다.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 9. 지원 -->
+<section class="join" id="join">
+  <div class="wrap">
+    <div class="join-box reveal">
+      <div class="center">
+        <span class="eyebrow">Apply</span>
+        <h2>당신의 다음 커리어,<br>스키마에서 시작합니다</h2>
+        <p class="lead">해온 일과 능력을 알려주시면, 그 커리어가 이어질 가평의 기회를 먼저 찾아 둡니다.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <fieldset class="step" aria-labelledby="st1">
+          <h3 class="step-h" id="st1"><i>1</i>나의 스키마</h3>
+          <label class="full"><span>나의 커리어 <em>(필수)</em></span>
+            <input id="f-career" name="career" maxlength="120" required placeholder="예: 중견기업 회계팀 25년">
+          </label>
+          <label class="full"><span>핵심 역량 · 잘하는 것 <em>(필수)</em></span>
+            <textarea id="f-skill" name="skill" maxlength="300" required placeholder="예: 장부 정리와 세무 신고, 숫자로 문제를 찾아내는 일, 엑셀 교육"></textarea>
+          </label>
+          <label class="full"><span>가평에서 그리는 다음 일</span>
+            <input id="f-next" name="next" maxlength="150" placeholder="예: 마을기업과 농가의 장부·세무를 돕는 일">
+          </label>
+          <div class="full">
+            <p class="ask-label">원하는 워크 스타일 <em>(여러 개 선택 가능)</em></p>
+            <div class="pick" id="f-mode">
+              <label><input type="checkbox" value="풀타임">풀타임</label>
+              <label><input type="checkbox" value="듀얼 커리어">듀얼 커리어</label>
+              <label><input type="checkbox" value="리모트">리모트 워크</label>
+              <label><input type="checkbox" value="스몰 창업">스몰 창업</label>
+              <label><input type="checkbox" value="프로보노">프로보노(재능 기여)</label>
+            </div>
+          </div>
+          <label class="full">넘어야 할 가장 큰 허들
+            <input id="f-worry" name="worry" maxlength="150" placeholder="예: 가평에서 이 일을 찾는 사람이 있을까">
+          </label>
+          <div class="card full" aria-live="polite">
+            <span>MY SCHEMA CARD</span>
+            <p id="card-text">위에 적으면 여기에 카드가 만들어집니다.</p>
+            <small id="card-meta"></small>
+          </div>
+        </fieldset>
+        <fieldset class="step" aria-labelledby="st2">
+          <h3 class="step-h" id="st2"><i>2</i>지원 정보</h3>
+          <label>이름<input id="f-name" name="name" autocomplete="name" required></label>
+          <label>휴대폰<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required></label>
+          <label class="full">이메일<input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label>레지던시 기간
+            <select id="f-length" name="length">
+              <option>3일 · Discovery</option><option selected>7일 · Prototype</option><option>30일 · Launch</option><option>상담 후 결정</option>
+            </select>
+          </label>
+          <label>희망 시기<input id="f-when" name="when" placeholder="예: 내년 4월"></label>
+          <label class="full agree"><input type="checkbox" id="f-agree" required> 상담과 커리어 매칭 안내를 위한 개인정보(이름·휴대폰·이메일·스키마) 수집에 동의합니다</label>
+          <input type="text" id="f-hp" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        </fieldset>
+        <button class="btn dark full" type="submit" id="f-submit">나의 스키마로 지원하기</button>
+        <p class="form-msg" id="form-msg" role="status"></p>
+        <button class="btn grey full" type="button" id="f-copy" hidden>스키마 카드 복사하기</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top">스키마빌리지</a>
+      <p>Local Career Residency · 기획·운영 반쪽농부미디어</p>
+      <p>© 2026 Schema Village</p>
+    </div>
+    <nav aria-label="바닥 메뉴">
+      <a href="#schema">스키마란</a>
+      <a href="#agenda">스키마 플로우</a>
+      <a href="#stay">레지던시</a>
+      <a href="#data">데이터 인사이트</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://jinpd.com/">jinpd.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
 </html>
